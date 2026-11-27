@@ -4,9 +4,13 @@
 
 Xiangchan is a local-first operations prototype for cooperatives, family farms, and rural businesses that need to turn fragmented product information into a reviewable online-promotion plan. The system structures product facts, retrieves public references, drafts channel-specific materials, records source and confidence information, and keeps a human confirmation step before export.
 
-The five-person project received First Prize in the Beijing Challenge Cup. I served as project lead and full-stack developer.
+The prototype was developed by a five-person project team. The official competition entry names **Jiawei Guo, Haonan Li, and Chaoran Chen** and received **First Prize** in the **"Qingzhi Future" New Quality Productive Forces Special Track** of the **"Qingchuang Beijing" 2026 "Challenge Cup" Capital University Student Entrepreneurship Plan Competition**. I served as project lead and full-stack developer.
+
+[View the original Chinese award certificate and its English translation](docs/challenge-cup-first-prize-certificate-bilingual.pdf).
 
 ![Xiangchan local prototype interface](docs/prototype-screenshot.png)
+
+The working interface is in Chinese because the intended users are Chinese agricultural cooperatives and rural businesses. An [English interface guide](docs/interface-guide.md) explains the main panels and workflow for international reviewers.
 
 ## Workflow
 
