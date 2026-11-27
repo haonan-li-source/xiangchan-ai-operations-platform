@@ -1,0 +1,13 @@
+{
+  "name": "xiangchan-ai-opc",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "node -e \"console.log('No build step required for this Node server app')\"",
+    "preview": "node server.js",
+    "test": "node --test"
+  }
+}

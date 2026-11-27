@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>乡产AI操盘手</title>
+    <meta
+      name="description"
+      content="面向县域乡产单品运营的 AI 工作台，将产品信息整理为可上线、可复核、可复用的运营包。"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="structure-sidebar" aria-label="项目结构">
+        <div class="sidebar-brand">
+          <span>运营工作台</span>
+          <strong>乡产AI操盘手</strong>
+        </div>
+        <nav class="sidebar-nav">
+          <div class="nav-group">
+            <span>01 产品总览</span>
+            <a class="sidebar-link" href="#overview"><i data-lucide="layout-dashboard"></i> 总览与价值</a>
+            <a class="sidebar-link" href="#challenge-fit"><i data-lucide="target"></i> 落地场景</a>
+          </div>
+          <div class="nav-group">
+            <span>02 标准流程</span>
+            <a class="sidebar-link" href="#process"><i data-lucide="workflow"></i> 工作流</a>
+            <a class="sidebar-link" href="#service-loop-panel"><i data-lucide="repeat-2"></i> 交付闭环</a>
+          </div>
+          <div class="nav-group">
+            <span>03 资料依据</span>
+            <a class="sidebar-link" href="#evidence"><i data-lucide="database"></i> 产业样本</a>
+            <a class="sidebar-link" href="#sample-loader"><i data-lucide="folder-input"></i> 样例输入</a>
+          </div>
+          <div class="nav-group">
+            <span>04 操作生成</span>
+            <a class="sidebar-link" href="#operate"><i data-lucide="edit-3"></i> 产品录入</a>
+            <a class="sidebar-link" href="#outputs"><i data-lucide="sparkles"></i> 生成状态</a>
+          </div>
+          <div class="nav-group">
+            <span>05 结果验证</span>
+            <a class="sidebar-link" href="#result"><i data-lucide="file-text"></i> 运营包</a>
+            <a class="sidebar-link" href="#validation"><i data-lucide="bar-chart-3"></i> 商业验证</a>
+          </div>
+        </nav>
+        <div class="sidebar-status">
+          <div>
+            <span>置信度</span>
+            <strong id="confidence-tag" data-tone="high">高置信度</strong>
+          </div>
+          <div>
+            <span>生成状态</span>
+            <strong id="readiness-tag">输出完整</strong>
+          </div>
+        </div>
+        <button class="sidebar-top" id="scroll-to-top" type="button">
+          <i data-lucide="chevron-up"></i>
+          回到顶部
+        </button>
+      </aside>
+
+      <div class="content-shell">
+        <header class="hero content-page is-active" id="overview">
+          <div class="hero__copy">
+            <span class="eyebrow">乡产运营 · AI 标准化工作流</span>
+            <h1>乡产AI操盘手</h1>
+            <p class="hero__lead">
+              一套面向县域乡产单品的标准化 AI 运营流程：先采集产品事实，再检索公开资料，最后生成可复核、可执行、可复盘的运营包。
+            </p>
+            <nav class="hero__actions" aria-label="核心动作">
+              <a href="#operate"><i data-lucide="file-edit"></i> 开始录入</a>
+              <a href="#result"><i data-lucide="sparkles"></i> 查看结果</a>
+              <a href="#validation"><i data-lucide="shield-check"></i> 查看验证</a>
+            </nav>
+            <div class="hero__stats">
+              <article>
+                <strong>一级：项目结构</strong>
+                <span>总览、流程、资料、操作、结果五个主模块</span>
+              </article>
+              <article>
+                <strong>二级：业务板块</strong>
+                <span>产品价值、样本依据、生成状态、运营验证分区呈现</span>
+              </article>
+              <article>
+                <strong>三级：可交付内容</strong>
+                <span>定位、卖点、详情页、短视频、FAQ、日历、复盘</span>
+              </article>
+            </div>
+          </div>
+          <aside class="hero__panel">
+            <div class="pricing-panel">
+              <h2>服务结构</h2>
+              <ul>
+                <li><strong>启动包：</strong>1999 元，完成单品上线表达（测算假设）</li>
+                <li><strong>月度代运营：</strong>2999 元/月，维护内容与私域（测算假设）</li>
+                <li><strong>活动支持：</strong>围绕节令、展会、直播节点单独评估</li>
+              </ul>
+            </div>
+          </aside>
+        </header>
+
+        <main class="workbench-main">
+          <section class="level-section content-page" id="challenge-fit">
+            <div class="level-section__header">
+              <span>一级模块 01</span>
+              <div>
+                <h2>产品价值与落地场景</h2>
+                <p>先看它解决什么实际问题，再看它如何进入日常产品运营流程。</p>
+              </div>
+            </div>
+            <div class="level-section__body module-grid--two">
+              <article class="panel">
+                <div class="panel__header">
+                  <h2>产品落地路径</h2>
+                  <p>围绕“产品录入、运营生成、发布复核、数据复盘”组织工作流，让乡产单品从零散资料进入可执行运营。</p>
+                </div>
+                <div class="insight-grid" id="challenge-alignment"></div>
+              </article>
+              <article class="panel">
+                <div class="panel__header">
+                  <h2>落地评估维度</h2>
+                  <p>围绕清晰度、可执行性、风控能力和复盘价值判断方案是否真正可用。</p>
+                </div>
+                <div class="score-grid" id="scoring-criteria"></div>
+              </article>
+            </div>
+          </section>
+
+          <section class="level-section content-page" id="process">
+            <div class="level-section__header">
+              <span>一级模块 02</span>
+              <div>
+                <h2>标准化流程</h2>
+                <p>把 AI 能力拆成可说明、可执行、可复盘的运营交付链路。</p>
+              </div>
+            </div>
+            <div class="level-section__body module-grid--three">
+              <article class="panel">
+                <div class="panel__header">
+                  <h2>标准运营工作流</h2>
+                  <p>从事实输入到复盘建议，形成一条可复用的轻量运营交付路径。</p>
+                </div>
+                <div class="mini-grid" id="workflow-list"></div>
+              </article>
+              <article class="panel">
+                <div class="panel__header">
+                  <h2>AI 伙伴架构</h2>
+                  <p>市场洞察、内容生产、客服协同、复盘和质量控制分别分工。</p>
+                </div>
+                <div class="architecture-grid" id="ai-architecture"></div>
+              </article>
+              <article class="panel" id="service-loop-panel">
+                <div class="panel__header">
+                  <h2>服务交付闭环</h2>
+                  <p>让使用者清楚看到每一步输入、确认、发布和复盘动作。</p>
+                </div>
+                <ol class="flow-list" id="service-loop"></ol>
+              </article>
+            </div>
+          </section>
+
+          <section class="level-section content-page" id="evidence">
+            <div class="level-section__header">
+              <span>一级模块 03</span>
+              <div>
+                <h2>资料依据与样例输入</h2>
+                <p>公开资料、演示样例和项目测算分层使用，避免把样例说成真实合作案例。</p>
+              </div>
+            </div>
+            <div class="level-section__body evidence-grid">
+              <article class="panel" id="reference-cases">
+                <div class="panel__header">
+                  <h2>公开产业样本库</h2>
+                  <p>点击切换不同品类。页面采用政府公开资料作为产业环境依据，并将公开资料、产品输入和项目测算分层呈现。</p>
+                </div>
+                <div class="case-tabs" id="reference-case-tabs"></div>
+                <div class="reference-case__note" id="reference-note"></div>
+                <div class="reference-fact-list" id="reference-facts"></div>
+                <div class="reference-case__interpretation" id="reference-interpretation"></div>
+              </article>
+              <div class="support-stack">
+                <article class="panel">
+                  <div class="panel__header">
+                    <h2>输入口径说明</h2>
+                    <p>样例输入用于测试生成结构，公开资料用于说明赛道基础，两者分层使用。</p>
+                  </div>
+                  <div class="notice-card" id="demo-input-notice"></div>
+                </article>
+                <article class="panel" id="sample-loader">
+                  <div class="panel__header">
+                    <h2>快速载入样例</h2>
+                    <p>选择一个样例后，表单和结果会同步更新。</p>
+                  </div>
+                  <div class="sample-list" id="sample-list"></div>
+                </article>
+              </div>
+            </div>
+          </section>
+
+          <section class="level-section content-page" id="operate">
+            <div class="level-section__header">
+              <span>一级模块 04</span>
+              <div>
+                <h2>产品录入与 AI 生成</h2>
+                <p>左侧填写事实，右侧查看 API 状态、生成进度、风险复核和本次记录。</p>
+              </div>
+            </div>
+            <div class="operation-grid">
+              <article class="panel" id="intake">
+            <div class="panel__header">
+              <h2>填写产品事实</h2>
+              <p>先填写可核验信息。认证、疗效、权威背书等敏感内容必须有依据，缺失时系统会提示人工确认。</p>
+            </div>
+            <section class="smart-intake">
+              <div class="smart-intake__header">
+                <div>
+                  <h3>智能录入</h3>
+                  <p>粘贴一整段产品介绍，系统会先本地预解析，再调用 AI 做语义匹配和补全。</p>
+                </div>
+                <button class="btn btn--secondary" id="fill-smart-demo" type="button">载入长文本样例</button>
+              </div>
+              <textarea
+                id="smart-intake-text"
+                placeholder="例如：我们有一款秦岭山野百花蜜，产地在陕西省商洛市柞水县，500g 单瓶 98-128 元，主要面向城市家庭和送礼客户..."
+              ></textarea>
+              <div class="smart-intake__actions">
+                <button class="btn btn--primary" id="parse-intake" type="button">AI 智能切片匹配</button>
+                <button class="btn btn--secondary" id="apply-intake" type="button" disabled>应用到表单</button>
+                <button class="btn btn--ghost" id="clear-smart-intake" type="button">清空智能录入</button>
+              </div>
+              <div class="smart-intake-report" id="smart-intake-report">
+                <p>等待粘贴产品介绍。</p>
+              </div>
+            </section>
+            <form id="intake-form" class="intake-form">
+              <div class="form-grid">
+                <label>
+                  <span>产品名称</span>
+                  <input name="productName" />
+                </label>
+                <label>
+                  <span>品类</span>
+                  <input name="category" />
+                </label>
+                <label>
+                  <span>产地</span>
+                  <input name="origin" />
+                </label>
+                <label>
+                  <span>目标客户</span>
+                  <input name="targetAudience" />
+                </label>
+                <label>
+                  <span>价格带</span>
+                  <input name="priceRange" />
+                </label>
+                <label>
+                  <span>销售渠道</span>
+                  <input name="salesChannels" />
+                </label>
+                <label class="full">
+                  <span>现有卖点</span>
+                  <textarea name="existingSellingPoints"></textarea>
+                </label>
+                <label>
+                  <span>保质期</span>
+                  <input name="shelfLife" />
+                </label>
+                <label>
+                  <span>认证/溯源</span>
+                  <input name="traceability" />
+                </label>
+                <label>
+                  <span>当前包装</span>
+                  <input name="currentPackaging" />
+                </label>
+                <label class="full">
+                  <span>现有销售问题</span>
+                  <textarea name="currentSalesProblems"></textarea>
+                </label>
+                <label class="full">
+                  <span>竞品信息</span>
+                  <textarea name="competitorInfo"></textarea>
+                </label>
+                <label class="full">
+                  <span>季节性说明</span>
+                  <textarea name="seasonality"></textarea>
+                </label>
+                <div class="form-section-title full">运营扩展信息</div>
+                <label>
+                  <span>使用角色</span>
+                  <select name="operatorRole">
+                    <option value="founder">创业者模式</option>
+                    <option value="cooperative">合作社模式</option>
+                    <option value="ecommerce">电商运营模式</option>
+                    <option value="government">管理汇报模式</option>
+                  </select>
+                </label>
+                <label class="full">
+                  <span>规格/组合</span>
+                  <textarea name="skuSpec" placeholder="例如规格、组合装、礼盒配置、定制能力"></textarea>
+                </label>
+                <label>
+                  <span>库存或供货能力</span>
+                  <input name="supplyCapacity" placeholder="例如首月可供货数量、补货周期" />
+                </label>
+                <label>
+                  <span>成本或毛利区间</span>
+                  <input name="costMargin" placeholder="仅作测算假设即可" />
+                </label>
+                <label class="full">
+                  <span>物流发货能力</span>
+                  <textarea name="logistics" placeholder="例如发货时效、包装保护、售后规则"></textarea>
+                </label>
+                <label>
+                  <span>推广目标</span>
+                  <input name="promotionGoal" placeholder="例如测咨询率、拉新、复购、团购询盘" />
+                </label>
+                <label>
+                  <span>预算区间</span>
+                  <input name="budgetRange" placeholder="例如首轮1000-3000元" />
+                </label>
+                <label>
+                  <span>活动窗口</span>
+                  <input name="campaignWindow" placeholder="例如中秋前45天、采收季" />
+                </label>
+                <label class="full">
+                  <span>可用素材</span>
+                  <textarea name="materialAssets" placeholder="例如产地照片、开箱视频、检测报告、客服截图"></textarea>
+                </label>
+                <label class="full">
+                  <span>客服高频问题</span>
+                  <textarea name="customerQuestions" placeholder="例如保质期、发货、售后、是否开发票"></textarea>
+                </label>
+                <label class="full">
+                  <span>合规约束</span>
+                  <textarea name="complianceConstraints" placeholder="例如不能宣传疗效、不能承诺收益、认证待核验"></textarea>
+                </label>
+                <label class="full">
+                  <span>额外信息</span>
+                  <textarea name="intakeExtraNotes" placeholder="智能录入无法归类但对 AI 有用的信息会放在这里"></textarea>
+                </label>
+              </div>
+              <div class="form-actions">
+                <button class="btn btn--primary" id="ai-generate" type="submit">AI 生成运营包</button>
+                <button class="btn btn--secondary" id="offline-generate" type="button">离线模板生成</button>
+                <button class="btn btn--secondary" id="fill-default" type="button">载入默认样例</button>
+                <button class="btn btn--ghost" id="clear-form" type="button">清空并查看最小输出</button>
+              </div>
+            </form>
+              </article>
+              <aside class="operation-side">
+                <article class="panel" id="outputs">
+                  <div class="panel__header">
+                    <h2>AI 工作窗口</h2>
+                    <p>显示当前 AI 正在做什么、已经完成什么，以及失败或兜底原因。</p>
+                  </div>
+                  <div class="generation-status__top">
+                    <span class="health-pill" id="api-health">正在检查本地 API</span>
+                  </div>
+                  <div class="ai-console">
+                    <div class="ai-console__pulse" aria-hidden="true"></div>
+                    <div>
+                      <span>当前任务</span>
+                      <strong id="ai-current-title">等待启动</strong>
+                      <p id="ai-current-detail">填写产品信息后点击 AI 生成运营包。</p>
+                    </div>
+                  </div>
+                  <div class="ai-progress">
+                    <div class="ai-progress__meta">
+                      <span id="ai-progress-text">0/5 已完成</span>
+                      <span id="ai-progress-state">待命</span>
+                    </div>
+                    <div class="ai-progress__bar">
+                      <div id="ai-progress-fill"></div>
+                    </div>
+                  </div>
+                  <div class="generation-status" id="generation-status"></div>
+                  <div class="ai-log">
+                    <div class="ai-log__title">
+                      <span>执行日志</span>
+                      <em>实时记录</em>
+                    </div>
+                    <ol id="ai-activity-log"></ol>
+                  </div>
+                </article>
+                <article class="panel">
+                  <div class="panel__header">
+                    <h2>风险复核清单</h2>
+                    <p>默认显示待核验信息和已清洗风险表达。</p>
+                  </div>
+                  <ul class="audit-list" id="audit-list"></ul>
+                </article>
+                <article class="panel">
+                  <div class="panel__header">
+                    <h2>生成记录</h2>
+                    <p>记录输入完整度、人工编辑建议和预期观察项。</p>
+                  </div>
+                  <ul class="audit-list" id="validation-list"></ul>
+                </article>
+              </aside>
+            </div>
+          </section>
+
+          <section class="level-section content-page" id="result">
+            <div class="level-section__header">
+              <span>一级模块 05</span>
+              <div>
+                <h2>标准运营包输出</h2>
+                <p>生成后的市场诊断、定向推荐、七段交付和引用来源集中展示。</p>
+              </div>
+            </div>
+            <section class="output-root" id="output-root"></section>
+          </section>
+
+          <section class="level-section content-page" id="validation">
+            <div class="level-section__header">
+              <span>一级模块 06</span>
+              <div>
+                <h2>商业模式与验证材料</h2>
+                <p>把成本测算、验证计划、竞品比较和资源配置放在一个收口区域，便于团队评估和落地执行。</p>
+              </div>
+            </div>
+            <div class="level-section__body module-grid--two">
+              <article class="panel">
+                <div class="panel__header">
+                  <h2>商业模式与成本测算</h2>
+                  <p>所有金额和容量都明确标注为“项目测算假设”。</p>
+                </div>
+                <ul class="audit-list" id="economics-list"></ul>
+              </article>
+              <article class="panel">
+                <div class="panel__header">
+                  <h2>验证方案</h2>
+                  <p>采用低成本、可公开获取资源完成轻量验证，先验证流程价值再扩大投入。</p>
+                </div>
+                <div class="insight-grid" id="validation-plan"></div>
+              </article>
+              <article class="panel">
+                <div class="panel__header">
+                  <h2>竞品比较</h2>
+                  <p>与传统代运营和单纯 AI 文案工具做正面对比。</p>
+                </div>
+                <div class="matrix-list" id="competition-list"></div>
+              </article>
+              <article class="panel">
+                <div class="panel__header">
+                  <h2>资源配置</h2>
+                  <p>说明首版服务所需角色、工具和执行边界。</p>
+                </div>
+                <ul class="audit-list" id="resource-list"></ul>
+              </article>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

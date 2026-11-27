@@ -1,0 +1,21 @@
+{
+  "deepseekApiKey": "填入你的 DeepSeek API Key",
+  "tavilyApiKey": "填入你的 Tavily API Key",
+  "deepseekBaseUrl": "https://api.deepseek.com",
+  "deepseekModel": "deepseek-v4-pro",
+  "deepseekFallbackModels": [],
+  "deepseekTimeoutMs": 240000,
+  "deepseekMaxTokens": 4500,
+  "deepseekTemperature": 0.2,
+  "deepseekRetries": 1,
+  "deepseekProgressIntervalMs": 10000,
+  "deepseekParseModel": "deepseek-v4-flash",
+  "deepseekParseFallbackModels": ["deepseek-v4-pro"],
+  "deepseekParseRetries": 2,
+  "deepseekParseTimeoutMs": 90000,
+  "deepseekParseMaxTokens": 2200,
+  "deepseekParseTemperature": 0.1,
+  "tavilyTimeoutMs": 20000,
+  "host": "127.0.0.1",
+  "port": 4173
+}
