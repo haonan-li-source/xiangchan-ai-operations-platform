@@ -4,9 +4,9 @@
 
 Xiangchan is a local-first operations prototype for cooperatives, family farms, and rural businesses that need to turn fragmented product information into a reviewable online-promotion plan. The system structures product facts, retrieves public references, drafts channel-specific materials, records source and confidence information, and keeps a human confirmation step before export.
 
-The prototype was developed by a five-person project team. The official competition entry names **Jiawei Guo, Haonan Li, and Chaoran Chen** and received **First Prize** in the **"Qingzhi Future" New Quality Productive Forces Special Track** of the **"Qingchuang Beijing" 2026 "Challenge Cup" Capital University Student Entrepreneurship Plan Competition**. I served as project lead and full-stack developer.
+The prototype was developed by a five-person project team and received **First Prize** in the **"Qingzhi Future" New Quality Productive Forces Special Track** of the **"Qingchuang Beijing" 2026 "Challenge Cup" Capital University Student Entrepreneurship Plan Competition**. I served as project lead and full-stack developer. The official certificate preserves the formal entrant attribution.
 
-[View the original Chinese award certificate and its English translation](docs/challenge-cup-first-prize-certificate-bilingual.pdf).
+[View the official award certificate issued in Chinese](docs/challenge-cup-beijing-first-prize-certificate-zh-CN.pdf). The English paragraph above identifies the competition, track, award level, and named entrants; a duplicate full-certificate translation is intentionally not included.
 
 ![Xiangchan local prototype interface](docs/prototype-screenshot.png)
 
@@ -69,4 +69,8 @@ styles.css  interface styling
 ## Evaluation scope
 
 The prototype was evaluated on five simulated agricultural-product cases using processing time, output completeness, and revision counts. It does not claim production integrations for payment, ordering, livestreaming, or real customer operations.
+
+## Conclusion
+
+The project demonstrates that fragmented product facts can be converted into a complete, reviewable operating package while preserving sources, uncertainty, and a human approval step. All 22 release tests pass, and the five simulated cases exercise the full intake-to-export workflow. The evidence supports prototype completeness and failure handling; it does not yet establish time savings, sales uplift, or user adoption in real cooperatives. Those outcomes require a field pilot with consented users and predefined evaluation measures.
 
