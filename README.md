@@ -2,7 +2,9 @@
 
 # Xiangchan AI Operations Platform
 
-Xiangchan is a local-first operations prototype for cooperatives, family farms, and rural businesses that need to turn fragmented product information into a reviewable online-promotion plan. The system structures product facts, retrieves public references, drafts channel-specific materials, records source and confidence information, and keeps a human confirmation step before export.
+Xiangchan is a local-first operations prototype for cooperatives, family farms, and rural businesses that need to turn fragmented product information into a reviewable online-promotion plan. Its design follows a **One Person Company** idea: one operator can move from product intake to positioning, content drafting, risk review, and export through a guided workflow without assembling a full e-commerce team. Structured forms, assisted text parsing, plain-language review prompts, and offline fallback reduce the technical barrier for rural entrepreneurs with limited experience using advanced AI tools.
+
+The system structures product facts, retrieves public references, drafts channel-specific materials, records source and confidence information, and keeps a human confirmation step before export. “One Person Company” describes the prototype's operating model; it is not a claim that the software establishes a legal company or replaces every business function.
 
 The prototype was developed by a five-person project team and received **First Prize** in the **"Qingzhi Future" New Quality Productive Forces Special Track** of the **"Qingchuang Beijing" 2026 "Challenge Cup" Beijing College Student Entrepreneurship Plan Competition**. I served as project lead and full-stack developer. The official certificate preserves the formal entrant attribution.
 
@@ -20,6 +22,8 @@ The working interface is in Chinese because the intended users are Chinese agric
 4. Generate positioning, selling points, product-page copy, short-video scripts, a seven-day calendar, and a risk review.
 5. Export the reviewed result as JSON, Markdown, or a printable page.
 
+Together, these steps package specialist tasks into one continuous operating path so a small producer can complete a first reviewable campaign draft without switching among multiple technical tools.
+
 ## Engineering choices
 
 - Node.js server with a dependency-light browser interface.
@@ -27,7 +31,7 @@ The working interface is in Chinese because the intended users are Chinese agric
 - Stable offline fallback when API keys are absent or an external request fails.
 - Source records, field-level confidence, and manual confirmation in the generation workflow.
 - Guardrails for exaggerated claims and unsupported product facts.
-- 22 automated tests covering configuration, intake, retrieval, generation, fallback behavior, risk handling, and export assumptions.
+- **22 automated tests** covering configuration, intake, retrieval, generation, fallback behavior, risk handling, and export assumptions.
 
 ## Run locally
 
@@ -52,19 +56,19 @@ cp config/api.example.json config/api.local.json
 npm test
 ```
 
-Current release check: 22 tests passed.
+Current release check: **22 tests passed**.
 
 ## Repository structure
 
-```text
-src/        parsing, retrieval, generation, configuration, and shared types
-tests/      automated tests
-config/     key-free configuration example
-app.js      browser interaction layer
-server.js   local server and API endpoints
-index.html  single-page interface
-styles.css  interface styling
-```
+| Path | Contents |
+|---|---|
+| `src/` | Parsing, retrieval, content generation, configuration helpers, and shared data types |
+| `tests/` | Automated release checks for the end-to-end workflow and failure handling |
+| `config/` | Key-free configuration example; private API settings remain outside version control |
+| `app.js` | Browser interaction and workflow-state logic |
+| `server.js` | Local web server and API endpoints |
+| `index.html` | Single-page application structure |
+| `styles.css` | Interface layout and visual styling |
 
 ## Evaluation scope
 
@@ -72,5 +76,5 @@ The prototype was evaluated on five simulated agricultural-product cases using p
 
 ## Conclusion
 
-The project demonstrates that fragmented product facts can be converted into a complete, reviewable operating package while preserving sources, uncertainty, and a human approval step. All 22 release tests pass, and the five simulated cases exercise the full intake-to-export workflow. The evidence supports prototype completeness and failure handling; it does not yet establish time savings, sales uplift, or user adoption in real cooperatives. Those outcomes require a field pilot with consented users and predefined evaluation measures.
+**The project demonstrates that one operator can convert fragmented product facts into a complete, reviewable operating package while preserving sources, uncertainty, and a human approval step.** All 22 release tests pass, and the five simulated cases exercise the full intake-to-export workflow. The evidence supports prototype completeness, accessibility of the guided workflow, and failure handling; it does not yet establish time savings, sales uplift, or user adoption in real cooperatives. Those outcomes require a field pilot with consented users and predefined evaluation measures.
 
