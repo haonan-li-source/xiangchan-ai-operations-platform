@@ -72,9 +72,9 @@ Current release check: **22 tests passed**.
 
 ## Evaluation scope
 
-The prototype was evaluated on five simulated agricultural-product cases using processing time, output completeness, and revision counts. It does not claim production integrations for payment, ordering, livestreaming, or real customer operations.
+Five simulated agricultural-product cases were used to exercise the complete intake-to-export workflow. Processing time, output completeness, and revision counts were defined as the evaluation measures for a future comparative pilot; no numerical manual-versus-platform advantage is claimed from the current archive. The prototype also does not claim production integrations for payment, ordering, livestreaming, or real customer operations.
 
 ## Conclusion
 
-**The project demonstrates that one operator can convert fragmented product facts into a complete, reviewable operating package while preserving sources, uncertainty, and a human approval step.** All 22 release tests pass, and the five simulated cases exercise the full intake-to-export workflow. The evidence supports prototype completeness, accessibility of the guided workflow, and failure handling; it does not yet establish time savings, sales uplift, or user adoption in real cooperatives. Those outcomes require a field pilot with consented users and predefined evaluation measures.
+**The project demonstrates that one operator can convert fragmented product facts into a complete, reviewable operating package while preserving sources, uncertainty, and a human approval step.** All 22 release tests pass, and the five simulated cases exercise the full intake-to-export workflow. The evidence supports prototype completeness and failure handling; it does not yet establish time savings, ease of use for real operators, sales uplift, or adoption in cooperatives. Those outcomes require a field pilot with consented users and predefined evaluation measures.
 
