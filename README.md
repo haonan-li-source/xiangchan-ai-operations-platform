@@ -10,7 +10,7 @@ The system structures product facts, retrieves public references, drafts channel
 
 The prototype was developed by a five-person project team and received **First Prize** in the **"Qingzhi Future" New Quality Productive Forces Special Track** of the **"Qingchuang Beijing" 2026 "Challenge Cup" Beijing College Student Entrepreneurship Plan Competition**. I served as project lead and full-stack developer. The official certificate preserves the formal entrant attribution.
 
-[View the official award certificate (Chinese original)](docs/challenge-cup-beijing-first-prize-certificate-zh-CN.pdf). The competition, track, award level, and year are summarized in English above for international review.
+[View the official award certificate (Chinese original)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/challenge-cup-beijing-first-prize-certificate-zh-CN.pdf). The competition, track, award level, and year are summarized in English above for international review.
 
 ![Xiangchan AI Operations Platform interface](docs/prototype-screenshot.png)
 

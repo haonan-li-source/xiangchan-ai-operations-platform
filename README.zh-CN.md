@@ -10,7 +10,7 @@
 
 原型由五人项目团队完成，获得“青创北京”2026 年“挑战杯”首都大学生创业计划竞赛“青智未来”新质生产力专项赛一等奖。本人担任项目负责人和全栈开发者；官方证书保留正式参赛署名。
 
-[查看官方中文原始获奖证书](docs/challenge-cup-beijing-first-prize-certificate-zh-CN.pdf)。
+[查看官方中文原始获奖证书](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/challenge-cup-beijing-first-prize-certificate-zh-CN.pdf)。
 
 ## 工作流程
 
