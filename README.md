@@ -2,7 +2,9 @@
 
 # Xiangchan AI Operations Platform
 
-Xiangchan is a local-first operations prototype for cooperatives, family farms, and rural businesses that need to turn fragmented product information into a reviewable online-promotion plan. Its design follows a **One Person Company** idea: one operator can move from product intake to positioning, content drafting, risk review, and export through a guided workflow without assembling a full e-commerce team. Structured forms, assisted text parsing, plain-language review prompts, and offline fallback reduce the technical barrier for rural entrepreneurs with limited experience using advanced AI tools.
+[Open the live demo (Chinese interface)](https://fengsheng.onrender.com/) · [English interface guide](docs/interface-guide.md)
+
+Xiangchan is a web-based AI operations platform that helps cooperatives, family farms, and rural businesses turn fragmented product information into a reviewable promotion plan. Its **One Person Company** design guides one operator through product intake, positioning, content drafting, risk review, and export. Structured forms, assisted text parsing, and plain-language prompts make the workflow easier to follow for people with limited experience using AI tools.
 
 The system structures product facts, retrieves public references, drafts channel-specific materials, records source and confidence information, and keeps a human confirmation step before export. “One Person Company” describes the prototype's operating model; it is not a claim that the software establishes a legal company or replaces every business function.
 
@@ -10,9 +12,9 @@ The prototype was developed by a five-person project team and received **First P
 
 [View the official award certificate (Chinese original)](docs/challenge-cup-beijing-first-prize-certificate-zh-CN.pdf). The competition, track, award level, and year are summarized in English above for international review.
 
-![Xiangchan local prototype interface](docs/prototype-screenshot.png)
+![Xiangchan AI Operations Platform interface](docs/prototype-screenshot.png)
 
-The working interface is in Chinese because the intended users are Chinese agricultural cooperatives and rural businesses. An [English interface guide](docs/interface-guide.md) explains the main panels and workflow for international reviewers.
+The demo uses the original Chinese interface designed for agricultural cooperatives and rural businesses. The project also runs locally and uses a rule-based fallback when external services are unavailable.
 
 ## Workflow
 
@@ -66,7 +68,7 @@ Current release check: **22 tests passed**.
 | `tests/` | Automated release checks for the end-to-end workflow and failure handling |
 | `config/` | Key-free configuration example; private API settings remain outside version control |
 | `app.js` | Browser interaction and workflow-state logic |
-| `server.js` | Local web server and API endpoints |
+| `server.js` | Node.js web server and API endpoints |
 | `index.html` | Single-page application structure |
 | `styles.css` | Interface layout and visual styling |
 
