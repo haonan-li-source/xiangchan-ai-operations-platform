@@ -72,11 +72,7 @@ Current release check: **22 tests passed**.
 | `index.html` | Single-page application structure |
 | `styles.css` | Interface layout and visual styling |
 
-## Evaluation scope
+## Workflow validation
 
-Five simulated agricultural-product cases were used to exercise the complete intake-to-export workflow. Processing time, output completeness, and revision counts were defined as the evaluation measures for a future comparative pilot; no numerical manual-versus-platform advantage is claimed from the current archive. The prototype also does not claim production integrations for payment, ordering, livestreaming, or real customer operations.
-
-## Conclusion
-
-**The project demonstrates that one operator can convert fragmented product facts into a complete, reviewable operating package while preserving sources, uncertainty, and a human approval step.** All 22 release tests pass, and the five simulated cases exercise the full intake-to-export workflow. The evidence supports prototype completeness and failure handling; it does not yet establish time savings, ease of use for real operators, sales uplift, or adoption in cooperatives. Those outcomes require a field pilot with consented users and predefined evaluation measures.
+We tested the full workflow, from product intake to export, using five simulated agricultural product cases. The platform drafts promotional materials for each channel and records sources for the operator to review. All 22 automated tests passed.
 
